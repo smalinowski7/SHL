@@ -7,7 +7,7 @@ library(arrow)
 library(dplyr)
 
 scraper_env <- new.env()
-source("R/scrapers.R", local = scraper_env) 
+source("R/scraper_functions.R", local = scraper_env) 
 
 
 
@@ -121,14 +121,27 @@ get_dataset_live <- function(dataset, current_season, league) {
 # Scrape one finished season and write it as Data/<league>/<dataset>/S<season>.parquet
 # Re-running overwrites that one file; other seasons are never touched.
 # ---------------------------------------------------------------------------
+
+
 save_season <- function(dataset, season, league) {
-  out_dir <- file.path("Data", league, dataset)
+  out_dir  <- file.path("Data", league, dataset)
+  out_file <- file.path(out_dir, paste0("S", season, ".parquet"))
   dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
   
-  scrapers[[dataset]](season, league) |>
-    mutate(season = as.integer(season)) |>
-    write_parquet(file.path(out_dir, paste0("S", season, ".parquet")))
+  new_data <- scrapers[[dataset]](seasons = season, league = league) |>
+    mutate(season = as.integer(season))
+  
+  # Match the existing seasons' column types (excluding the file being replaced)
+  existing <- setdiff(list.files(out_dir, pattern = "\\.parquet$", full.names = TRUE), out_file)
+  if (length(existing) > 0) {
+    template <- open_dataset(existing, unify_schemas = TRUE) |> head(0) |> collect()
+    new_data <- bind_rows(template, new_data)
+  }
+  
+  write_parquet(new_data, out_file)
 }
+
+
 
 # -----------------------------------------------------------
 # Helpful one line code to save all datasets for a new season
@@ -136,8 +149,23 @@ save_season <- function(dataset, season, league) {
 save_new_seasons <- function(season, leagues = c("shl", "smjhl")) {
   for (ds in names(scrapers)) {
     for (lg in leagues) {
+      ok <- tryCatch({ get_dataset(ds, lg); TRUE }, error = \(e) FALSE)
+      message(ds, " / ", lg, ": ", if (ok) "OK" else "FAILED")
       message("Saving ", ds, " / ", lg, " / ", season)
-      save_season(ds, lg, season)
+      save_season(ds, season, lg)
     }
   }
 }
+
+
+check_datasets <- function(leagues = c("shl", "smjhl")) {
+  for (ds in names(scrapers)) {
+    for (lg in leagues) {
+      msg <- tryCatch({ get_dataset(dataset = ds, league = lg); "OK" },
+                      error = \(e) conditionMessage(e))
+      message(ds, " / ", lg, ": ", msg)
+    }
+  }
+}
+
+
