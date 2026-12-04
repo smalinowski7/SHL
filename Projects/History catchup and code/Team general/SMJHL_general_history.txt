@@ -1,61 +1,61 @@
 reg season
 
-:armada: ANC: 2167-1901-322 | 4656 | 0.53 | 7
-:kraken: CAR: 2227-1813-348 | 4802 | 0.547 | 7
-:raptors: COL: 1888-1587-303 | 4079 | 0.54 | 1
-:falcons: DET: 2237-1816-337 | 4811 | 0.548 | 14
-:grizzlies: GFG: 793-1015-106 | 1692 | 0.442 | 0
-:knights: KEL: 2144-1906-340 | 4628 | 0.527 | 10
-:timber: MET: 1930-1569-273 | 4133 | 0.548 | 8
-:battleborn: NBB: 1186-960-132 | 2504 | 0.55 | 1
-:berserkers: NL: 1585-1028-165 | 3335 | 0.6 | 4
-:highlanders: OTT: 477-396-51 | 1005 | 0.544 | 0
-:citadelles: QCC: 1361-796-121 | 2843 | 0.624 | 12
-:tidal: SDT: 436-430-58 | 930 | 0.503 | 0
-:scarecrows: STL: 1962-2061-329 | 4253 | 0.489 | 9
-:walleye: TBW: 897-892-125 | 1919 | 0.501 | 0
-:whalers: VAN: 2208-1865-317 | 4733 | 0.539 | 14
-:malamutes: YUM: 1321-1264-193 | 2835 | 0.51 | 0
+:armada: ANC: 2184-1948-324 | 4692 | 0.526 | 8
+:kraken: CAR: 2264-1840-350 | 4878 | 0.548 | 7
+:raptors: COL: 1939-1600-305 | 4183 | 0.544 | 1
+:falcons: DET: 2257-1860-339 | 4853 | 0.545 | 14
+:grizzlies: GFG: 830-1040-110 | 1770 | 0.447 | 0
+:knights: KEL: 2174-1939-343 | 4691 | 0.526 | 10
+:timber: MET: 1953-1607-278 | 4184 | 0.545 | 8
+:battleborn: NBB: 1195-1015-134 | 2524 | 0.538 | 1
+:berserkers: NL: 1618-1059-167 | 3403 | 0.598 | 4
+:highlanders: OTT: 521-416-53 | 1095 | 0.553 | 0
+:citadelles: QCC: 1396-825-123 | 2915 | 0.622 | 12
+:tidal: SDT: 476-451-63 | 1015 | 0.513 | 0
+:scarecrows: STL: 1995-2091-332 | 4322 | 0.489 | 9
+:walleye: TBW: 926-926-128 | 1980 | 0.5 | 0
+:whalers: VAN: 2258-1877-321 | 4837 | 0.543 | 14
+:malamutes: YUM: 1361-1287-196 | 2918 | 0.513 | 0
 
 
 playoffs
 
-:armada: ANC: 341-356 | 74-6 | 8
-:kraken: CAR: 417-392 | 75-5 | 10
-:raptors: COL: 229-291 | 61-4 | 2
-:falcons: DET: 335-373 | 76-4 | 8
-:grizzlies: GFG: 64-118 | 25-4 | 0
-:knights: KEL: 415-371 | 72-8 | 12
-:timber: MET: 307-285 | 54-11 | 6
-:battleborn: NBB: 151-161 | 34-1 | 1
-:berserkers: NL: 263-226 | 44-1 | 6
-:highlanders: OTT: 77-70 | 14-0 | 0
-:citadelles: QCC: 271-177 | 34-1 | 8
-:tidal: SDT: 81-72 | 14-0 | 0
-:scarecrows: STL: 352-370 | 74-6 | 10
-:walleye: TBW: 73-124 | 27-2 | 0
-:whalers: VAN: 379-350 | 72-8 | 14
-:malamutes: YUM: 213-232 | 45-0 | 2
+:armada: ANC: 341-360 | 75-6 | 8
+:kraken: CAR: 421-397 | 76-5 | 10
+:raptors: COL: 239-295 | 62-4 | 2
+:falcons: DET: 337-377 | 77-4 | 8
+:grizzlies: GFG: 67-122 | 26-4 | 0
+:knights: KEL: 419-378 | 73-8 | 12
+:timber: MET: 308-289 | 55-11 | 6
+:battleborn: NBB: 151-165 | 35-1 | 1
+:berserkers: NL: 272-232 | 45-1 | 6
+:highlanders: OTT: 82-76 | 15-0 | 0
+:citadelles: QCC: 273-181 | 35-1 | 8
+:tidal: SDT: 96-80 | 15-0 | 1
+:scarecrows: STL: 353-374 | 75-6 | 10
+:walleye: TBW: 75-128 | 28-2 | 0
+:whalers: VAN: 395-354 | 73-8 | 14
+:malamutes: YUM: 217-238 | 46-0 | 2
 
 
 Made streak
 
-:armada: ANC: 24 seasons (S66-S89)
+:armada: ANC: 25 seasons (S66-present)
 :kraken: CAR: 26 seasons (S10-S35)
 :raptors: COL: 30 seasons (S39-S68)
 :falcons: DET: 26 seasons (S36-S61)
-:grizzlies: GFG: 14 seasons (S76-S89)
+:grizzlies: GFG: 15 seasons (S76-present)
 :knights: KEL: 26 seasons (S10-S35)
-:timber: MET: 28 seasons (S62-S89)
-:battleborn: NBB: 28 seasons (S62-S89)
-:berserkers: NL: 22 seasons (S45-S66, S68-S89)
-:highlanders: OTT: 14 seasons (S76-S89)
-:citadelles: QCC: 18 seasons (S72-S89)
-:tidal: SDT: 14 seasons (S76-S89)
+:timber: MET: 29 seasons (S62-present)
+:battleborn: NBB: 29 seasons (S62-present)
+:berserkers: NL: 23 seasons (S68-present)
+:highlanders: OTT: 15 seasons (S76-present)
+:citadelles: QCC: 19 seasons (S72-present)
+:tidal: SDT: 15 seasons (S76-present)
 :scarecrows: STL: 22 seasons (S10-S31)
-:walleye: TBW: 19 seasons (S71-S89)
+:walleye: TBW: 20 seasons (S71-present)
 :whalers: VAN: 23 seasons (S10-S32)
-:malamutes: YUM: 45 seasons (S45-S89)
+:malamutes: YUM: 46 seasons (S45-present)
 
 
 Missed streak

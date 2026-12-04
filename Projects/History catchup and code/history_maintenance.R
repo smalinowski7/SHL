@@ -43,36 +43,36 @@
 ### Get from All stars/League
 
 # 
-# team_cup_roster(team_abbr = "SDT",
-#                 cup_season =  89,
-#                 league_numeric = 1)
-# team_cup_awards(team_abbr = "ANC",
-#                 season = 88,
-#                 league_numeric = 1)
+# team_cup_roster(team_abbr = "TOR",
+#                 cup_season =  90,
+#                 league_numeric = 0)
+# team_cup_awards(team_abbr = "HAM",
+#                 season = 89,
+#                 league_numeric = 0)
 # 
-# team_profile_standings(season_numeric = 89,
+# team_profile_standings(season_numeric = 90,
 #                        league_numeric = 1)
-# team_profile_awards(league_numeric = 1,
-#                     season_numeric = 88)
+# team_profile_awards(league_numeric = 0,
+#                     season_numeric = 89)
 # 
-# team_profile_records(season = 89,
-#                      league_numeric = 1)
+# team_profile_records(season = 90,
+#                      league_numeric = 0)
 # 
-# draft_season_summary(league = "SMJHL",
-#                      season = 89)
+# draft_season_summary(league = "SHL",
+#                      season = 90)
 #
-# team_summary_page(league_numeric = 0,
-#                   season_numeric = 89)
+# team_summary_page(league_numeric = 1,
+#                   season_numeric = 90)
 # 
-# shl_all_stars(88)
+# shl_all_stars(89)
 # 
-# smjhl_all_stars(88)
+# smjhl_all_stars(89)
 
 
 library(tidyverse)
 library(httr)
 library(jsonlite)
-source("scraper_functions.R")
+source("R/data_helpers.R")
 
 
 ###########################################################
@@ -81,7 +81,7 @@ source("scraper_functions.R")
 
 
 # Load meta
-team_meta <- read.csv("Data/SHL/index_team_meta.csv") 
+team_meta <- get_dataset("index_team_meta", league = "shl")
 
 
 team_abb_map <- team_meta %>%
@@ -93,7 +93,7 @@ team_abb_map <- team_abb_map %>%
   select(id, abbreviation)
 
 
-team_meta_j <- read.csv("Data/SMJHL/index_team_meta.csv") 
+team_meta_j <- get_dataset("index_team_meta", league = "smjhl")
 
 
 team_abb_map_j <- team_meta_j %>%
@@ -132,31 +132,31 @@ shl_tenure <- read_csv("Projects/History catchup and code/shl_gm_start.csv")
 smjhl_tenure <- read_csv("Projects/History catchup and code/smjhl_gm_start.csv")
 
 # Load SHL team stats
-rs_stats <- read_csv("Data/SHL/index_player_stats.csv")
-po_stats <- read_csv('Data/SHL/Playoffs/index_player_stats.csv')
-rs_stats_g <- read_csv("Data/SHL/index_goalie_stats.csv")
-po_stats_g <- read_csv("Data/SHL/Playoffs/index_goalie_stats.csv")
+rs_stats <-get_dataset("index_player_stats", league = "shl")
+po_stats <- get_dataset("playoffs_index_player_stats", league = "shl")
+rs_stats_g <- get_dataset("index_goalie_stats", league = "shl")
+po_stats_g <- get_dataset("playoffs_index_goalie_stats", league = "shl")
 
 
 # Load SMJHL team stats
-rs_stats_j <- read_csv("Data/SMJHL/index_player_stats.csv")
-po_stats_j <- read_csv('Data/SMJHL/Playoffs/index_player_stats.csv')
-rs_stats_g_j <- read_csv("Data/SMJHL/index_goalie_stats.csv")
-po_stats_g_j <- read_csv("Data/SMJHL/Playoffs/index_goalie_stats.csv")
+rs_stats_j <-get_dataset("index_player_stats", league = "smjhl")
+po_stats_j <- get_dataset("playoffs_index_player_stats", league = "smjhl")
+rs_stats_g_j <- get_dataset("index_goalie_stats", league = "smjhl")
+po_stats_g_j <- get_dataset("playoffs_index_goalie_stats", league = "smjhl")
 
 
 # Load ratings and select tpe
-player_ratings <- read_csv("Data/SHL/index_player_ratings.csv") %>%
+player_ratings <- get_dataset("index_player_ratings", league = "shl") %>%
   select(id, season, appliedTPE)
-goalie_ratings <- read_csv("Data/SHL/index_goalie_ratings.csv") %>%
+goalie_ratings <- get_dataset("index_goalie_ratings", league = "shl") %>%
   select(id, season, appliedTPE)
 ratings <- rbind(player_ratings, goalie_ratings)
 
-j_player_ratings <- read_csv("Data/SMJHL/index_player_ratings.csv") %>%
+j_player_ratings <- get_dataset("index_player_ratings", league = "smjhl") %>%
   select(id, season, appliedTPE)
-j_goalie_ratings <- read_csv("Data/SMJHL/index_goalie_ratings.csv") %>%
+j_goalie_ratings <- get_dataset("index_goalie_ratings", league = "smjhl") %>%
   select(id, season, appliedTPE)
-j_ratings <- rbind(j_player_ratings, j_goalie_ratings)
+j_ratings <- rbind(player_ratings, goalie_ratings)
 
 
 # Load team all time stats
@@ -177,13 +177,13 @@ j_first_round <- draft_df %>%
 
 
 # Load standings
-shl_standings <- read_csv("Data/SHL/index_standings.csv")
+shl_standings <- get_dataset("index_standings", league = "shl")
 
-j_standings <- read_csv("Data/SMJHL/index_standings.csv")
+j_standings <- get_dataset("index_standings", league = "smjhl")
 
 
 # Load and format playoff schedules
-po_sch <- read_csv("Data/SHL/Playoffs/index_schedule.csv") %>%
+po_sch <- get_dataset("playoffs_index_schedule", league = "shl") %>%
   filter(type == "Playoffs")
 
 po_list <- list()
@@ -226,7 +226,7 @@ po_sch_sum <- po_sch_formatted %>%
 
 
 # Repeat for the J
-po_sch_j <- read_csv("Data/SMJHL/Playoffs/index_schedule.csv") %>%
+po_sch_j <- get_dataset("playoffs_index_schedule", league = "smjhl") %>%
   filter(type == "Playoffs")
 
 po_list_j <- list()

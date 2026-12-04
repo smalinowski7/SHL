@@ -1,79 +1,79 @@
 reg season
 
-:inferno: ATL: 1367-735-126 | 2860 | 0.642 | 2
-:platoon: BAP: 2473-2101-376 | 5322 | 0.538 | 9
-:stampede: BUF: 2105-1407-266 | 4476 | 0.592 | 4
-:dragons: CGY: 2560-2000-390 | 5510 | 0.557 | 7
-:syndicate: CHI: 1555-1023-150 | 3260 | 0.598 | 2
-:six: CIN: 188-253-21 | 397 | 0.43 | 0
-:glacierguardians: DEN: 295-146-21 | 611 | 0.661 | 0
-:blizzard: EDM: 2663-1884-363 | 5689 | 0.579 | 14
-:steelhawks: HAM: 2639-1922-389 | 5671 | 0.573 | 9
-:panthers: LAP: 2433-1975-382 | 5248 | 0.548 | 6
-:valkyries: MAD: 207-224-31 | 445 | 0.482 | 0
-:rage: MAN: 2077-2485-348 | 4502 | 0.458 | 0
-:monarchs: MIN: 2044-2409-337 | 4425 | 0.462 | 2
-:patriotes: MTL: 720-1160-100 | 1540 | 0.389 | 0
-:wolfpack: NEW: 2405-1801-330 | 5140 | 0.567 | 7
-:specters: NOL: 1407-1148-173 | 2987 | 0.547 | 1
-:sound: NSH: 216-228-18 | 450 | 0.487 | 0
-:forge: PHI: 1230-615-135 | 2595 | 0.655 | 2
-:argonauts: SEA: 1172-920-136 | 2480 | 0.557 | 4
-:pride: SFP: 1580-1930-268 | 3428 | 0.454 | 5
-:barracuda: TBB: 2221-2297-432 | 4874 | 0.492 | 1
-:renegades: TEX: 2419-1795-322 | 5163 | 0.569 | 3
-:stars: TOR: 2288-2266-396 | 4972 | 0.502 | 2
-:aurora: WPG: 2460-2089-401 | 5321 | 0.537 | 8
+:inferno: ATL: 1401-763-130 | 2932 | 0.639 | 2
+:platoon: BAP: 2505-2132-379 | 5389 | 0.537 | 9
+:stampede: BUF: 2149-1427-268 | 4566 | 0.594 | 4
+:dragons: CGY: 2594-2026-396 | 5584 | 0.557 | 7
+:syndicate: CHI: 1591-1049-154 | 3336 | 0.597 | 2
+:six: CIN: 202-302-24 | 428 | 0.405 | 0
+:glacierguardians: DEN: 342-165-21 | 705 | 0.668 | 0
+:blizzard: EDM: 2682-1926-368 | 5732 | 0.576 | 14
+:steelhawks: HAM: 2683-1942-391 | 5761 | 0.574 | 10
+:panthers: LAP: 2479-1989-388 | 5346 | 0.55 | 6
+:valkyries: MAD: 247-247-34 | 528 | 0.5 | 0
+:rage: MAN: 2087-2539-350 | 4524 | 0.455 | 0
+:monarchs: MIN: 2091-2426-339 | 4521 | 0.466 | 2
+:patriotes: MTL: 728-1216-102 | 1558 | 0.381 | 0
+:wolfpack: NEW: 2455-1813-334 | 5244 | 0.57 | 7
+:specters: NOL: 1442-1177-175 | 3059 | 0.547 | 1
+:sound: NSH: 229-278-21 | 479 | 0.454 | 0
+:forge: PHI: 1275-633-138 | 2688 | 0.657 | 2
+:argonauts: SEA: 1201-954-139 | 2541 | 0.554 | 4
+:pride: SFP: 1595-1978-271 | 3461 | 0.45 | 5
+:barracuda: TBB: 2245-2336-435 | 4925 | 0.491 | 1
+:renegades: TEX: 2463-1813-326 | 5255 | 0.571 | 3
+:stars: TOR: 2345-2274-397 | 5087 | 0.507 | 2
+:aurora: WPG: 2485-2126-405 | 5375 | 0.536 | 8
 
 
 playoffs
 
-:inferno: ATL: 221-182 | 34-0 | 3
-:platoon: BAP: 274-304 | 60-29 | 5
-:stampede: BUF: 280-243 | 49-16 | 5
-:dragons: CGY: 306-323 | 67-22 | 8
-:syndicate: CHI: 192-167 | 34-10 | 2
-:six: CIN: 1-16 | 4-3 | 0
-:glacierguardians: DEN: 25-31 | 7-0 | 0
-:blizzard: EDM: 418-333 | 65-23 | 12
-:steelhawks: HAM: 418-358 | 68-21 | 9
-:panthers: LAP: 264-278 | 57-28 | 5
-:valkyries: MAD: 2-24 | 6-1 | 0
-:rage: MAN: 205-220 | 44-44 | 4
-:monarchs: MIN: 200-239 | 45-40 | 3
-:patriotes: MTL: 47-61 | 13-17 | 0
-:wolfpack: NEW: 313-312 | 55-25 | 7
-:specters: NOL: 163-199 | 39-5 | 1
-:sound: NSH: 4-16 | 4-3 | 0
-:forge: PHI: 189-159 | 30-0 | 1
-:argonauts: SEA: 179-136 | 26-8 | 4
-:pride: SFP: 153-149 | 28-37 | 4
-:barracuda: TBB: 235-288 | 54-35 | 1
-:renegades: TEX: 269-276 | 58-22 | 6
-:stars: TOR: 193-252 | 55-34 | 1
-:aurora: WPG: 327-312 | 58-31 | 7
+:inferno: ATL: 221-186 | 35-0 | 3
+:platoon: BAP: 275-308 | 61-29 | 5
+:stampede: BUF: 287-250 | 50-16 | 5
+:dragons: CGY: 309-327 | 68-22 | 8
+:syndicate: CHI: 193-171 | 35-10 | 2
+:six: CIN: 1-16 | 4-4 | 0
+:glacierguardians: DEN: 32-36 | 8-0 | 0
+:blizzard: EDM: 418-333 | 65-24 | 12
+:steelhawks: HAM: 421-362 | 69-21 | 10
+:panthers: LAP: 269-282 | 58-28 | 5
+:valkyries: MAD: 3-28 | 7-1 | 0
+:rage: MAN: 205-220 | 44-45 | 4
+:monarchs: MIN: 214-250 | 46-40 | 3
+:patriotes: MTL: 47-61 | 13-18 | 0
+:wolfpack: NEW: 323-319 | 56-25 | 7
+:specters: NOL: 163-203 | 40-5 | 1
+:sound: NSH: 4-16 | 4-4 | 0
+:forge: PHI: 195-163 | 31-0 | 1
+:argonauts: SEA: 179-136 | 26-9 | 4
+:pride: SFP: 153-149 | 28-38 | 4
+:barracuda: TBB: 236-292 | 55-35 | 1
+:renegades: TEX: 278-282 | 59-22 | 6
+:stars: TOR: 209-260 | 56-34 | 1
+:aurora: WPG: 327-312 | 58-32 | 7
 
 
 Made streak
 
-:inferno: ATL: 34 seasons (S56-present)
+:inferno: ATL: 35 seasons (S56-present)
 :platoon: BAP: 12 seasons (S70-S81)
 :stampede: BUF: 37 seasons (S46-S82)
 :dragons: CGY: 18 seasons (S46-S63)
 :syndicate: CHI: 19 seasons (S59-S77)
 :six: CIN: 3 seasons (S85-S87)
-:glacierguardians: DEN: 7 seasons (S83-present)
+:glacierguardians: DEN: 8 seasons (S83-present)
 :blizzard: EDM: 22 seasons (S44-S65)
 :steelhawks: HAM: 17 seasons (S50-S66)
 :panthers: LAP: 13 seasons (S56-S68)
-:valkyries: MAD: 4 seasons (S86-present)
+:valkyries: MAD: 5 seasons (S86-present)
 :rage: MAN: 10 seasons (S49-S58)
 :monarchs: MIN: 7 seasons (S73-S79)
 :patriotes: MTL: 7 seasons (S66-S72)
-:wolfpack: NEW: 23 seasons (S67-present)
-:specters: NOL: 27 seasons (S63-present)
+:wolfpack: NEW: 24 seasons (S67-present)
+:specters: NOL: 28 seasons (S63-present)
 :sound: NSH: 4 seasons (S85-S88)
-:forge: PHI: 30 seasons (S60-present)
+:forge: PHI: 31 seasons (S60-present)
 :argonauts: SEA: 14 seasons (S59-S72)
 :pride: SFP: 11 seasons (S71-S81)
 :barracuda: TBB: 14 seasons (S71-S84)
@@ -89,7 +89,7 @@ N/A
 :stampede: BUF: 8 seasons (S25-S32)
 :dragons: CGY: 5 seasons (S71-S75)
 :syndicate: CHI: 3 seasons (S48-S50)
-:six: CIN: 2 seasons (S88-present)
+:six: CIN: 3 seasons (S88-present)
 N/A
 :blizzard: EDM: 6 seasons (S76-S81)
 :steelhawks: HAM: 8 seasons (S30-S37)
@@ -100,11 +100,11 @@ N/A
 :patriotes: MTL: 8 seasons (S73-S80)
 :wolfpack: NEW: 4 seasons (S10-S13)
 :specters: NOL: 5 seasons (S58-S62)
-:sound: NSH: 2 seasons (S83-S84)
+:sound: NSH: 2 seasons (S83-S84, S89-present)
 N/A
 :argonauts: SEA: 5 seasons (S73-S77)
-:pride: SFP: 9 seasons (S25-S33)
+:pride: SFP: 9 seasons (S25-S33, S82-present)
 :barracuda: TBB: 7 seasons (S11-S17, S52-S58)
 :renegades: TEX: 7 seasons (S48-S54)
 :stars: TOR: 6 seasons (S38-S43)
-:aurora: WPG: 5 seasons (S29-S33, S59-S63, S85-present)
+:aurora: WPG: 6 seasons (S85-present)

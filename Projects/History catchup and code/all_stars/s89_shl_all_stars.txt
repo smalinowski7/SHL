@@ -1,0 +1,38 @@
+[align=center]
+:shl: :shl: :shl: :shl: :shl: :shl: :shl:
+[size=x-large][b][u]S89 All-Star Teams[/u][/b][/size]
+:shl: :shl: :shl: :shl: :shl: :shl: :shl:
+
+
+[size=large][b]1st Team All-SHL[/b][/size]
+F - Kim Chaewon :steelhawks:
+F - Wednesy Shrinetime :north stars:
+F - Shiny Rainbow :wolfpack:
+D - Campbell Fischermann :argonauts:
+D - Jack Ellul :wolfpack:
+G - PeanutButter Zamboni :steelhawks:
+
+[size=large][b]2nd Team All-SHL[/b][/size]
+F - Jacob Marsh :forge:
+F - Greyson Willis :steelhawks:
+F - Thurston Bull :renegades:
+D - Bartholomew Aittokallio Lorequavius :north stars:
+D - Jett Labyrinth :specters:
+G - Song Ju-gong :valkyries:
+
+[size=large][b]3rd Team All-SHL[/b][/size]
+F - Jauhnne Hawky :forge:
+F - Dejana Kaptina :stampede:
+D - Enlightened Centrist :steelhawks:
+D - Kal Åkar Kekkonen :inferno:
+D - Tiny Princess :steelhawks:
+G - Victor Bjork-Pejlikka :argonauts:
+
+[size=large][b]Rookie Team All-SHL[/b][/size]
+F - Nice Pants :forge:
+F - Sterling Novikov :platoon:
+F - Annie Time :valkyries:
+D - Matthew Fox :wolfpack:
+D - Max Laflamme :renegades:
+G - Kevin Broadway :panthers:
+[/align]
